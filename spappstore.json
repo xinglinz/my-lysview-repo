@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "Lysview (Custom)",
+  "apps": [
+    {
+      "id": "0x000000B9",
+      "name": "Lysview",
+      "version": "2.1.1-fix1",
+      "versionCode": 15,
+      "summary": "Lysview 2.1.1-fix1 (IHU 3.2): default 30 fps with 30/60 toggle, reverse/radar popup fix, OMX/memory crash fixes, crash logging.",
+      "author": "Zephyre195 (custom phase1)",
+      "url": "packages/0x000000B9-2.1.1-fix1.zip",
+      "size": 2034656,
+      "sha256": "bdc2dbd53d35eedfbfc8016d86aad92a65a0a792e91f53cfc6f9bdba3fae7846",
+      "ihu": [
+        "3.2"
+      ],
+      "icon": "images/0x000000B9.png"
+    }
+  ]
+}
