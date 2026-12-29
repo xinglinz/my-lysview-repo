@@ -5,13 +5,13 @@
     {
       "id": "0x000000B9",
       "name": "Lysview",
-      "version": "2.1.1-fix1",
-      "versionCode": 15,
-      "summary": "Lysview 2.1.1-fix1 (IHU 3.2): default 30 fps with 30/60 toggle, reverse/radar popup fix, OMX/memory crash fixes, crash logging.",
-      "author": "Zephyre195 (custom phase1)",
-      "url": "0x000000B9-2.1.1-fix1.zip",
-      "size": 2034656,
-      "sha256": "bdc2dbd53d35eedfbfc8016d86aad92a65a0a792e91f53cfc6f9bdba3fae7846",
+      "version": "2.2.0-map1",
+      "versionCode": 16,
+      "summary": "Lysview 2.2.0-map1 (IHU 3.2): optional driver display map (default OFF, Issue #1 forceKeyFrame fixed), 30/60 fps toggle, reverse/radar & crash fixes, logging.",
+      "author": "Zephyre195 (custom phase2)",
+      "url": "0x000000B9-2.2.0-map1.zip",
+      "size": 2407634,
+      "sha256": "3c4ad39245afe83b57b6bf8c86833ce9c85cc5b628e3194dbe0bf779ac9bceb7",
       "ihu": [
         "3.2"
       ],
